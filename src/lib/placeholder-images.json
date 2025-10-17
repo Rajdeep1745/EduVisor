@@ -1,0 +1,10 @@
+{
+  "placeholderImages": [
+    {
+      "id": "pathfinder-hero",
+      "description": "An inspiring image of a person looking towards a horizon for the hero section.",
+      "imageUrl": "/icons/home_bg.jpeg",
+      "imageHint": "inspiring horizon"
+    }
+  ]
+}
